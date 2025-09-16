@@ -1,0 +1,19 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    background-color: #005bbb; /* насыщенный синий фон */
+    padding: 0 20px;
+    height: 100px;
+    position: sticky;
+    top: 0;
+  
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #66b3ff; /* голубой круг вокруг дельфина */
+  padding: 5px;
+  margin-right: 20px;
+}

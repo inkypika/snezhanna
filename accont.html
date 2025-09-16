@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Дельфин — Личный кабинет</title>
+  <link rel="stylesheet" href="mi.css">
+  <link rel="stylesheet" href="main.css">
+
+  <header class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="photo_2025-07-01_15-42-33.jpg" alt="Логотип Дельфина"></a>
+    </div>
+  <nav class="nav-links">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О нас</a>
+      <a href="catalog.html" class="dropdown-toggle">Каталог</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="reviews.html">Отзывы</a>
+      <a href="register.html">Регистрация</a>
+    </header>
+
+  <main>
+    <h1>Личный кабинет</h1>
+    <p class="welcome">Здравствуйте, <strong>Пользователь</strong>! Добро пожаловать в ваш личный кабинет.</p>
+
+    <div class="actions" style="text-align:center;">
+      <a href="cart.html" class="btn" aria-label="Просмотреть корзину">Корзина</a>
+      <button class="btn" onclick="alert('Выход из аккаунта пока не реализован')" aria-label="Выйти из аккаунта">Выйти</button>
+    </div>
+
+    <section class="cart" aria-label="Текущие товары в корзине">
+      <h2>Ваша корзина</h2>
+      <ul class="cart-items" id="cartItems">
+        <li class="empty-cart">Ваша корзина пуста.</li>
+      </ul>
+    </section>
+  </main>
+
+</body>
+</html>

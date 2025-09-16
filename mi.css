@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+    color: #003366;
+  }
+
+  .navbar {
+    display: flex;
+    align-items: center;
+    background-color: #005bbb; /* насыщенный синий фон */
+    padding: 15 20px;
+    height: 100px;
+    position: sticky;
+    top: 0;
+  
+}
+
+  header {
+    background-color: #005bbb;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    flex-grow: 1;
+    justify-content: center;
+}
+  
+  .nav-links > a {
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 6px 10px;
+    position: relative;
+  }
+  
+
+  header .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  header .logo img {
+    width: 50px;
+    height: 50px;
+    background-color: #87cefa;
+    border-radius: 50%;
+    padding: 1px;
+    object-fit: contain;
+  }
+  header .logo span {
+    font-weight: 700;
+    font-size: 24px;
+    color: white;
+  }
+  nav a {
+    color: white;
+    margin-left: 25px;
+    font-weight: 600;
+    font-size: 18px;
+    text-decoration: none;
+  }
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+  main {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 20px 50px;
+  }
+  h1 {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #005bbb;
+  }
+  .welcome {
+    font-size: 18px;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+
+  /* Кнопки */
+  .btn {
+    display: inline-block;
+    background-color: #005bbb;
+    color: white;
+    padding: 12px 25px;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 10px 10px 30px 10px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+    text-decoration: none;
+  }
+  .btn:hover {
+    background-color: #003366;
+  }
+
+  /* Корзина */
+  .cart {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #f0f8ff;
+  }
+  .cart h2 {
+    margin-top: 0;
+    color: #003366;
+    font-weight: 700;
+  }
+  .cart-items {
+    list-style: none;
+    padding-left: 0;
+  }
+  .cart-items li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 16px;
+    color: #003366;
+  }
+  .cart-items li:last-child {
+    border-bottom: none;
+  }
+  .empty-cart {
+    color: #cc0000;
+    font-weight: 600;
+    font-style: italic;
+    text-align: center;
+    margin: 20px 0;
+  }

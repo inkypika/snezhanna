@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Магазин "Дельфин"</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="photo_2025-07-01_15-42-33.jpg" alt="Логотип Дельфина"></a>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О нас</a>
+
+
+      <div class="dropdown">
+        <a href="catalog.html" class="dropdown-toggle">Каталог</a>
+        <div class="dropdown-menu">
+          <input type="text" placeholder="Поиск...">
+          <ul>
+            <li><a href="#">Овощи</a></li>
+            <li><a href="#">Фрукты</a></li>
+            <li><a href="#">Мясо</a></li>
+            <li><a href="#">Специи</a></li>
+            <li><a href="#">Хоз товары</a></li>
+          </ul>
+        </div>
+      </div>
+      <a href="contacts.html">Контакты</a>
+      <a href="reviews.html">Отзывы</a>
+      <a href="register.html">Регистрация</a>
+
+      <a href="accont.html" class="avatar-link" aria-label="Личный кабинет">
+        <div class="avatar-icon" role="img" aria-hidden="true">
+          <!-- Иконка пользователя SVG -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" width="28" height="28">
+            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+          </svg>
+        </div>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="main-section">
+      <h1>Добро пожаловать в продуктовый магазин "Дельфин"!</h1>
+      <p>Мы рады предложить вам качественные продукты по доступным ценам в удобном расположении рядом с домом.</p>
+    </section>
+
+    <!-- В main в index.html добавляем после основного контента -->
+
+    <section class="new-arrivals">
+      <h2>Новинки товаров</h2>
+      <div class="product-cards">
+        <div class="product-card">
+          <img src="https://bromart.kz/wp-content/uploads/2024/06/img_1514.jpeg" alt="Яблоки" />
+          <h3>Печенье к чаю</h3>
+          <p class="price">150 ₽</p>
+          <button class="buy-btn" data-id="1" data-name="Яблоки" data-price="150">Купить</button>
+        </div>
+      <div class="product-card">
+        <img src="https://apeti.ru/upload/iblock/d6a/dr2gmx1lcbegv879kqpv11hufqf373c7/perets_krasnyy_pripravych_molotyy_50_g.jpg" alt="Перец" />
+          <h3>Специя красный перец</h3>
+          <p class="price">250 ₽</p>
+          <button class="buy-btn" data-id="2" data-name="Красный перец" data-price="250">Купить</button>
+      </div>
+      <div class="product-card">
+        <img src="https://well-foods.ru/wp-content/uploads/2020/01/%D0%9A%D1%80%D0%B5%D0%BC-%D0%BC%D0%B5%D0%B4-%D0%A6%D0%B2%D0%B5%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B9.png" alt="Мёд" />
+          <h3>Мёд натуральный</h3>
+          <p class="price">400 ₽</p>
+          <button class="buy-btn" data-id="3" data-name="Мёд натуральный" data-price="400">Купить</button>
+      </div>
+      <div class="product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3etrZkk33wdXzQlFoL611IdNuCPelnFS44g&s" alt="Яблоки" />
+          <h3>Маршмэллоу</h3>
+          <p class="price">77 ₽</p>
+          <button class="buy-btn" data-id="1" data-name="Яблоки" data-price="150">Купить</button>
+        </div>
+      </div>
+      <!-- <div class="to_continie">
+        <button>Далее..</button>
+      </div> -->
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Магазин "Дельфин". Все права защищены.</p>
+  </footer>
+</body>
+</html>
